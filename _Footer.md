@@ -1,0 +1,1 @@
+Documented snapshot: [v1.3.10-1.20.1](https://github.com/Atlasroar/Modern_Minecarts/tree/v1.3.10-1.20.1). Original author: [Kipama](https://github.com/Kipama/Modern_Minecarts). AI-assisted documentation. [Home](Home) | [Credits and licensing](Credits-and-licensing)
